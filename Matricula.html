@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matricula</title>
+
+    <link rel="stylesheet" href="Estilo.css" />
+    
+</head>
+<body>
+
+<div class="container">
+    <h1>Formulário de Matrícula</h1>
+
+    <form name="Form-Matricula" method="post">
+        <label>Nome:</label>
+        <input type="text" name="nome" minlength="3" placeholder="Nome do Aluno" required />
+
+        <label>Email:</label>
+        <input type="email" name="Email" minlength="15" placeholder="Email do Aluno" required />
+
+        <label>Contato:</label>
+        <input type="tel" name="Contato" minlength="11" placeholder="Contato do Aluno" required />
+
+        <label>Curso:</label><br>
+
+        <input type="radio" name="curso" value="ADS" id="rdADS" />
+        <label for="rdADS">ADS</label><br>
+
+        <input type="radio" name="curso" value="EDS" id="rdEDS" />
+        <label for="rdEDS">Engenharia de Software</label><br>
+
+        <input type="radio" name="curso" value="CDE" id="rdCDE" />
+        <label for="rdCDE">Ciência de Dados</label><br><br>
+
+        <button type="submit">Matricular-se</button>
+    </form>
+</div>
+
+</body>
